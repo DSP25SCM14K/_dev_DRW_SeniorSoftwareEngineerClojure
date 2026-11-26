@@ -4,14 +4,16 @@ Role-focused portfolio for Dev Kumar. Static HTML, CSS, and JavaScript with an a
 
 ## Company and role research
 
-The site’s visual and content direction reflects the published role scope; public-facing copy emphasizes the work and experience without naming a target company.
+**Role and company context.** DRW’s Global Trading Operations Clojure role sits in the Unified Platform group and covers trade processing, reconciliation, settlement, and workflow automation across conventional and digital-asset markets. The posting values direct work with business users, domain modeling, high-availability Clojure/JVM services, service architecture, testing, maintainability, and operational ownership across both legacy and greenfield systems.
+
+**Résumé fit and portfolio decisions.** The resume maps from trade capture and RabbitMQ services through DDD reconciliation and settlement flows, Kubernetes service reliability, JVM GC tuning, and automated property testing/on-call support. The site uses a trade-lifecycle diagram to make that operational scope visible.
 
 Official sources reviewed:
 
-- [DRW — Senior Software Engineer, Global Trading Operations (Clojure)](https://www.drw.com/work-at-drw/listings?filterType=keyword&value=software)
-- [DRW — Who we are](https://www.drw.com/work-at-drw/who-we-are)
-- [DRW — firm home](https://www.drw.com/)
+- [https://www.drw.com/work-at-drw/listings?filterType=keyword&value=software](https://www.drw.com/work-at-drw/listings?filterType=keyword&value=software)
+- [https://www.drw.com/work-at-drw/who-we-are](https://www.drw.com/work-at-drw/who-we-are)
+- [https://www.drw.com/](https://www.drw.com/)
 
 ## Publish
 
-GitHub Actions deploys this static website to GitHub Pages on pushes to `main`.
+GitHub Actions deploys this static website to GitHub Pages on pushes to `main`. Experience section: 15 bullets.
